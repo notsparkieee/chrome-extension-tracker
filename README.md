@@ -42,7 +42,7 @@ This repository contains the following folders:
 2. **Load the Extension in Chrome**  
    - Open Chrome and go to `chrome://extensions/`.  
    - Enable **Developer Mode** (toggle at the top-right).  
-   - Click on **Load unpacked** and select the `starter-files` or `final-code` folder.
+   - Click on **Load unpacked** and select the `starter-files` or `final-code` folder..
 
 ---
 
